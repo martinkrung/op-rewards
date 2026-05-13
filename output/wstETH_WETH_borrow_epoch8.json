@@ -1,0 +1,19 @@
+{
+  "distributionChainId": 10,
+  "computeChainId": 10,
+  "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+  "startTimestamp": 1782939600,
+  "startTimestamp_human": "2026-07-01 21:00 UTC",
+  "rewardToken": "0x4200000000000000000000000000000000000042",
+  "amount": "458380000000000000000",
+  "forwardingEnabled": true,
+  "forwardingList": [],
+  "distributionMethodParameters": {
+    "distributionMethod": "DUTCH_AUCTION",
+    "distributionSettings": {}
+  },
+  "campaignType": 189,
+  "controller": "0xa8d25cac55f1453900c38746751e83a37481630b",
+  "endTimestamp": 1783544400,
+  "endTimestamp_human": "2026-07-08 21:00 UTC"
+}
