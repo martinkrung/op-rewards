@@ -2,15 +2,16 @@
 
 _Generated: 2026-06-22_
 
-## Per-market summary
+## Markets
 
 | Market | Supply OP | Borrow OP | Total OP |
 |---|---:|---:|---:|
 | WBTC_USDC | 92,804.96 | 26,955.12 | 119,760.08 |
 | wstETH_USDC | 66,666.70 | 16,666.60 | 83,333.30 |
 | wstETH_WETH | 37,500.10 | 9,408.00 | 46,908.10 |
+| **Grand total** | **196,971.76** | **53,029.72** | **250,001.48** |
 
-## Epoch detail
+## Epochs
 
 | Epoch | Start (UTC) | Start (CEST) | WBTC_USDC Supply | WBTC_USDC Borrow | wstETH_USDC Supply | wstETH_USDC Borrow | wstETH_WETH Supply | wstETH_WETH Borrow | Epoch Total | Cumulative |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -23,8 +24,6 @@ _Generated: 2026-06-22_
 | Epoch 7 | 29 Jul 2026 19:00 | 29 Jul 2026 21:00 | 11,132.40 | 2,783.10 | 7,334.50 | 1,930.00 | 4,125.70 | 1,176.00 | 28,481.70 | 222,900.30 |
 | Epoch 8 | 05 Aug 2026 19:00 | 05 Aug 2026 21:00 | 10,563.58 | 2,640.90 | 6,967.80 | 1,833.50 | 3,919.40 | 1,176.00 | 27,101.18 | 250,001.48 |
 | **Sum** |  |  | **92,804.96** | **26,955.12** | **66,666.70** | **16,666.60** | **37,500.10** | **9,408.00** | **250,001.48** | **250,001.48** |
-
-**Grand total: 250,001.48 OP** (Supply 196,971.76 / Borrow 53,029.72)
 
 ## Notes
 

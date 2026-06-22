@@ -410,6 +410,7 @@ def _write_report(
     for r in rows:
         total = r["supply"] + r["borrow"]
         simple.append(f"| {r['market']} | {fmt(r['supply'])} | {fmt(r['borrow'])} | {fmt(total)} |")
+    simple.append(f"| **Grand total** | **{fmt(grand_supply)}** | **{fmt(grand_borrow)}** | **{fmt(grand_total)}** |")
     simple += [
         "",
         "## Epochs",
@@ -431,11 +432,6 @@ def _write_report(
             + " | ".join(fmt(v) for v in vals)
             + f" | {fmt(_ep_total)} | {fmt(_cum)} |"
         )
-    simple += [
-        "",
-        f"**Grand total: {fmt(grand_total)} OP** "
-        f"(Supply {fmt(grand_supply)} / Borrow {fmt(grand_borrow)})",
-    ]
     (output_dir / "campaign_summary.md").write_text("\n".join(simple) + "\n")
 
     # --- report.md (detailed) ---
@@ -445,7 +441,7 @@ def _write_report(
         "",
         f"_Generated: {date.today()}_",
         "",
-        "## Per-market summary",
+        "## Markets",
         "",
         "| Market | Supply OP | Borrow OP | Total OP |",
         "|---|---:|---:|---:|",
@@ -455,6 +451,8 @@ def _write_report(
         lines.append(
             f"| {r['market']} | {fmt(r['supply'])} | {fmt(r['borrow'])} | {fmt(total)} |"
         )
+    lines.append(f"| **Grand total** | **{fmt(grand_supply)}** | **{fmt(grand_borrow)}** | **{fmt(grand_total)}** |")
+
     # --- detail table ---
     n_epochs = len(next(iter(epochs_data.values()))["supply"])
     col_headers = []
@@ -465,7 +463,7 @@ def _write_report(
 
     lines += [
         "",
-        f"## {epoch_label} detail",
+        "## Epochs",
         "",
         "| " + " | ".join([epoch_label] + date_headers + col_headers) + " |",
         "|" + "|".join(["---"] * (1 + len(date_headers)) + ["---:"] * len(col_headers)) + "|",
@@ -495,12 +493,6 @@ def _write_report(
     grand = sum(col_sums)
     sum_cells = [f"**{fmt(v)}**" for v in col_sums] + [f"**{fmt(grand)}**", f"**{fmt(grand)}**"]
     lines.append("| **Sum** | " + " | ".join([""] * len(date_headers) + sum_cells) + " |")
-    lines += [
-        "",
-        f"**Grand total: {fmt(grand_total)} OP** "
-        f"(Supply {fmt(grand_supply)} / Borrow {fmt(grand_borrow)})",
-    ]
-
     lines += [
         "",
         "## Notes",
