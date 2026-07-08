@@ -1,0 +1,1066 @@
+[
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1778706000,
+    "startTimestamp_human": "2026-05-13 21:00 UTC",
+    "amount": "1234111955516916280308",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1778792400,
+    "endTimestamp_human": "2026-05-14 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1778792400,
+    "startTimestamp_human": "2026-05-14 21:00 UTC",
+    "amount": "1234111955516916280308",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1778878800,
+    "endTimestamp_human": "2026-05-15 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1778878800,
+    "startTimestamp_human": "2026-05-15 21:00 UTC",
+    "amount": "1234111955516916280308",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1778965200,
+    "endTimestamp_human": "2026-05-16 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1778965200,
+    "startTimestamp_human": "2026-05-16 21:00 UTC",
+    "amount": "1251746222539288571695",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779051600,
+    "endTimestamp_human": "2026-05-17 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779051600,
+    "startTimestamp_human": "2026-05-17 21:00 UTC",
+    "amount": "1287014756584033156939",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779138000,
+    "endTimestamp_human": "2026-05-18 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779138000,
+    "startTimestamp_human": "2026-05-18 21:00 UTC",
+    "amount": "1322283290628777749589",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779224400,
+    "endTimestamp_human": "2026-05-19 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779224400,
+    "startTimestamp_human": "2026-05-19 21:00 UTC",
+    "amount": "1357551824673522334832",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779310800,
+    "endTimestamp_human": "2026-05-20 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779310800,
+    "startTimestamp_human": "2026-05-20 21:00 UTC",
+    "amount": "1392820358718266932420",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779397200,
+    "endTimestamp_human": "2026-05-21 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779397200,
+    "startTimestamp_human": "2026-05-21 21:00 UTC",
+    "amount": "1428088892763011505319",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779483600,
+    "endTimestamp_human": "2026-05-22 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779483600,
+    "startTimestamp_human": "2026-05-22 21:00 UTC",
+    "amount": "1463357426807756102907",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779570000,
+    "endTimestamp_human": "2026-05-23 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779570000,
+    "startTimestamp_human": "2026-05-23 21:00 UTC",
+    "amount": "1470413181731341759273",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779656400,
+    "endTimestamp_human": "2026-05-24 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779656400,
+    "startTimestamp_human": "2026-05-24 21:00 UTC",
+    "amount": "1449256157533768497626",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779742800,
+    "endTimestamp_human": "2026-05-25 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779742800,
+    "startTimestamp_human": "2026-05-25 21:00 UTC",
+    "amount": "1428099133336195231536",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779829200,
+    "endTimestamp_human": "2026-05-26 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779829200,
+    "startTimestamp_human": "2026-05-26 21:00 UTC",
+    "amount": "1406942109138621969889",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1779915600,
+    "endTimestamp_human": "2026-05-27 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1779915600,
+    "startTimestamp_human": "2026-05-27 21:00 UTC",
+    "amount": "1385785084941048700837",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780002000,
+    "endTimestamp_human": "2026-05-28 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780002000,
+    "startTimestamp_human": "2026-05-28 21:00 UTC",
+    "amount": "1364628060743475446594",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780088400,
+    "endTimestamp_human": "2026-05-29 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780088400,
+    "startTimestamp_human": "2026-05-29 21:00 UTC",
+    "amount": "1343471036545902177542",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780174800,
+    "endTimestamp_human": "2026-05-30 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780174800,
+    "startTimestamp_human": "2026-05-30 21:00 UTC",
+    "amount": "1323368791386252466222",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780261200,
+    "endTimestamp_human": "2026-05-31 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780261200,
+    "startTimestamp_human": "2026-05-31 21:00 UTC",
+    "amount": "1304321325264526296491",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780347600,
+    "endTimestamp_human": "2026-06-01 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780347600,
+    "startTimestamp_human": "2026-06-01 21:00 UTC",
+    "amount": "1285273859142800122760",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780434000,
+    "endTimestamp_human": "2026-06-02 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780434000,
+    "startTimestamp_human": "2026-06-02 21:00 UTC",
+    "amount": "1266226393021073953030",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780520400,
+    "endTimestamp_human": "2026-06-03 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780520400,
+    "startTimestamp_human": "2026-06-03 21:00 UTC",
+    "amount": "1247178926899347776632",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780606800,
+    "endTimestamp_human": "2026-06-04 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780606800,
+    "startTimestamp_human": "2026-06-04 21:00 UTC",
+    "amount": "1228131460777621613568",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780693200,
+    "endTimestamp_human": "2026-06-05 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780693200,
+    "startTimestamp_human": "2026-06-05 21:00 UTC",
+    "amount": "1209083994655895437171",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780779600,
+    "endTimestamp_human": "2026-06-06 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780779600,
+    "startTimestamp_human": "2026-06-06 21:00 UTC",
+    "amount": "1190999142413439303606",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780866000,
+    "endTimestamp_human": "2026-06-07 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780866000,
+    "startTimestamp_human": "2026-06-07 21:00 UTC",
+    "amount": "1173876904050253198343",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1780952400,
+    "endTimestamp_human": "2026-06-08 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1780952400,
+    "startTimestamp_human": "2026-06-08 21:00 UTC",
+    "amount": "1156754665687067089484",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781038800,
+    "endTimestamp_human": "2026-06-09 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781038800,
+    "startTimestamp_human": "2026-06-09 21:00 UTC",
+    "amount": "1139632427323880984220",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781125200,
+    "endTimestamp_human": "2026-06-10 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781125200,
+    "startTimestamp_human": "2026-06-10 21:00 UTC",
+    "amount": "1122510188960694872964",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781211600,
+    "endTimestamp_human": "2026-06-11 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781211600,
+    "startTimestamp_human": "2026-06-11 21:00 UTC",
+    "amount": "1105387950597508773693",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781298000,
+    "endTimestamp_human": "2026-06-12 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781298000,
+    "startTimestamp_human": "2026-06-12 21:00 UTC",
+    "amount": "1088265712234322662437",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781384400,
+    "endTimestamp_human": "2026-06-13 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781384400,
+    "startTimestamp_human": "2026-06-13 21:00 UTC",
+    "amount": "1071983200872201907978",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781470800,
+    "endTimestamp_human": "2026-06-14 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781470800,
+    "startTimestamp_human": "2026-06-14 21:00 UTC",
+    "amount": "1056540416511146497250",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781557200,
+    "endTimestamp_human": "2026-06-15 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781557200,
+    "startTimestamp_human": "2026-06-15 21:00 UTC",
+    "amount": "1041097632150091083279",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781643600,
+    "endTimestamp_human": "2026-06-16 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781643600,
+    "startTimestamp_human": "2026-06-16 21:00 UTC",
+    "amount": "1025654847789035672551",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781730000,
+    "endTimestamp_human": "2026-06-17 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781730000,
+    "startTimestamp_human": "2026-06-17 21:00 UTC",
+    "amount": "1010212063427980256418",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781816400,
+    "endTimestamp_human": "2026-06-18 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781816400,
+    "startTimestamp_human": "2026-06-18 21:00 UTC",
+    "amount": "994769279066924851095",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781902800,
+    "endTimestamp_human": "2026-06-19 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781902800,
+    "startTimestamp_human": "2026-06-19 21:00 UTC",
+    "amount": "979326494705869434962",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1781989200,
+    "endTimestamp_human": "2026-06-20 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1781989200,
+    "startTimestamp_human": "2026-06-20 21:00 UTC",
+    "amount": "964672234479960755954",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782075600,
+    "endTimestamp_human": "2026-06-21 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782075600,
+    "startTimestamp_human": "2026-06-21 21:00 UTC",
+    "amount": "950806498389198802290",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782162000,
+    "endTimestamp_human": "2026-06-22 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782162000,
+    "startTimestamp_human": "2026-06-22 21:00 UTC",
+    "amount": "936940762298436845714",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782248400,
+    "endTimestamp_human": "2026-06-23 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782248400,
+    "startTimestamp_human": "2026-06-23 21:00 UTC",
+    "amount": "923075026207674892049",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782334800,
+    "endTimestamp_human": "2026-06-24 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782334800,
+    "startTimestamp_human": "2026-06-24 21:00 UTC",
+    "amount": "909209290116912933532",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782421200,
+    "endTimestamp_human": "2026-06-25 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782421200,
+    "startTimestamp_human": "2026-06-25 21:00 UTC",
+    "amount": "895343554026150984721",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782507600,
+    "endTimestamp_human": "2026-06-26 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782507600,
+    "startTimestamp_human": "2026-06-26 21:00 UTC",
+    "amount": "881477817935389026204",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782594000,
+    "endTimestamp_human": "2026-06-27 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782594000,
+    "startTimestamp_human": "2026-06-27 21:00 UTC",
+    "amount": "868298200247936566463",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782680400,
+    "endTimestamp_human": "2026-06-28 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782680400,
+    "startTimestamp_human": "2026-06-28 21:00 UTC",
+    "amount": "855804700963793594919",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782766800,
+    "endTimestamp_human": "2026-06-29 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782766800,
+    "startTimestamp_human": "2026-06-29 21:00 UTC",
+    "amount": "843311201679650620752",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782853200,
+    "endTimestamp_human": "2026-06-30 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782853200,
+    "startTimestamp_human": "2026-06-30 21:00 UTC",
+    "amount": "830817702395507649208",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1782939600,
+    "endTimestamp_human": "2026-07-01 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1782939600,
+    "startTimestamp_human": "2026-07-01 21:00 UTC",
+    "amount": "818324203111364673291",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1783026000,
+    "endTimestamp_human": "2026-07-02 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1783026000,
+    "startTimestamp_human": "2026-07-02 21:00 UTC",
+    "amount": "805830703827221706120",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1783112400,
+    "endTimestamp_human": "2026-07-03 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1783112400,
+    "startTimestamp_human": "2026-07-03 21:00 UTC",
+    "amount": "793337204543078730204",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1783198800,
+    "endTimestamp_human": "2026-07-04 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1783198800,
+    "startTimestamp_human": "2026-07-04 21:00 UTC",
+    "amount": "787090454901007246618",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1783285200,
+    "endTimestamp_human": "2026-07-05 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1783285200,
+    "startTimestamp_human": "2026-07-05 21:00 UTC",
+    "amount": "787090454901007246618",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1783371600,
+    "endTimestamp_human": "2026-07-06 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1783371600,
+    "startTimestamp_human": "2026-07-06 21:00 UTC",
+    "amount": "787090454901007246618",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1783458000,
+    "endTimestamp_human": "2026-07-07 21:00 UTC"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1783458000,
+    "startTimestamp_human": "2026-07-07 21:00 UTC",
+    "amount": "787090454901007246618",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
+    "endTimestamp": 1783544400,
+    "endTimestamp_human": "2026-07-08 21:00 UTC"
+  }
+]

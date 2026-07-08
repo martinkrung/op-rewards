@@ -5,13 +5,14 @@
     "distributionMethod": "DUTCH_AUCTION",
     "distributionSettings": {}
   },
-  "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70B",
+  "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
   "rewardToken": "0x4200000000000000000000000000000000000042",
   "startTimestamp": 1778706000,
   "amount": "14000000000000000000",
   "forwardingEnabled": true,
   "forwardingList": [],
   "campaignType": 188,
-  "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-  "endTimestamp": 1778713200
+  "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+  "endTimestamp": 1778713200,
+  "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9/vault"
 }

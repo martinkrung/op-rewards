@@ -6,17 +6,18 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1778706000,
-    "startTimestamp_human": "2026-05-13 21:00 UTC",
+    "startTimestamp": 1781722800,
+    "startTimestamp_human": "2026-06-17 19:00 UTC",
     "amount": "5331800000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1779310800,
-    "endTimestamp_human": "2026-05-20 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1782327600,
+    "endTimestamp_human": "2026-06-24 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   },
   {
     "distributionChainId": 10,
@@ -25,17 +26,18 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1779310800,
-    "startTimestamp_human": "2026-05-20 21:00 UTC",
+    "startTimestamp": 1782327600,
+    "startTimestamp_human": "2026-06-24 19:00 UTC",
     "amount": "5331800000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1779915600,
-    "endTimestamp_human": "2026-05-27 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1782932400,
+    "endTimestamp_human": "2026-07-01 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   },
   {
     "distributionChainId": 10,
@@ -44,17 +46,18 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1779915600,
-    "startTimestamp_human": "2026-05-27 21:00 UTC",
+    "startTimestamp": 1782932400,
+    "startTimestamp_human": "2026-07-01 19:00 UTC",
     "amount": "5065200000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1780520400,
-    "endTimestamp_human": "2026-06-03 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1783537200,
+    "endTimestamp_human": "2026-07-08 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   },
   {
     "distributionChainId": 10,
@@ -63,17 +66,18 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1780520400,
-    "startTimestamp_human": "2026-06-03 21:00 UTC",
-    "amount": "4812000000000000000000",
+    "startTimestamp": 1783537200,
+    "startTimestamp_human": "2026-07-08 19:00 UTC",
+    "amount": "2441257951937335720800",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1781125200,
-    "endTimestamp_human": "2026-06-10 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1783882800,
+    "endTimestamp_human": "2026-07-12 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   },
   {
     "distributionChainId": 10,
@@ -82,17 +86,38 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1781125200,
-    "startTimestamp_human": "2026-06-10 21:00 UTC",
+    "startTimestamp": 1783882800,
+    "startTimestamp_human": "2026-07-12 19:00 UTC",
+    "amount": "2370742048062664279200",
+    "forwardingEnabled": true,
+    "forwardingList": [],
+    "campaignType": 188,
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1784228400,
+    "endTimestamp_human": "2026-07-16 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
+  },
+  {
+    "distributionChainId": 10,
+    "computeChainId": 10,
+    "distributionMethodParameters": {
+      "distributionMethod": "DUTCH_AUCTION",
+      "distributionSettings": {}
+    },
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
+    "rewardToken": "0x4200000000000000000000000000000000000042",
+    "startTimestamp": 1784228400,
+    "startTimestamp_human": "2026-07-16 19:00 UTC",
     "amount": "4571400000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1781730000,
-    "endTimestamp_human": "2026-06-17 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1784833200,
+    "endTimestamp_human": "2026-07-23 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   },
   {
     "distributionChainId": 10,
@@ -101,17 +126,18 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1781730000,
-    "startTimestamp_human": "2026-06-17 21:00 UTC",
+    "startTimestamp": 1784833200,
+    "startTimestamp_human": "2026-07-23 19:00 UTC",
     "amount": "4342800000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1782334800,
-    "endTimestamp_human": "2026-06-24 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1785438000,
+    "endTimestamp_human": "2026-07-30 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   },
   {
     "distributionChainId": 10,
@@ -120,17 +146,18 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1782334800,
-    "startTimestamp_human": "2026-06-24 21:00 UTC",
+    "startTimestamp": 1785438000,
+    "startTimestamp_human": "2026-07-30 19:00 UTC",
     "amount": "4125700000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1782939600,
-    "endTimestamp_human": "2026-07-01 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1786042800,
+    "endTimestamp_human": "2026-08-06 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   },
   {
     "distributionChainId": 10,
@@ -139,16 +166,17 @@
       "distributionMethod": "DUTCH_AUCTION",
       "distributionSettings": {}
     },
-    "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
+    "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "startTimestamp": 1782939600,
-    "startTimestamp_human": "2026-07-01 21:00 UTC",
+    "startTimestamp": 1786042800,
+    "startTimestamp_human": "2026-08-06 19:00 UTC",
     "amount": "3919400000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
-    "targetToken": "0x3410ad9C785A32c489feB5973edC3b167DaC6Ff8",
-    "endTimestamp": 1783544400,
-    "endTimestamp_human": "2026-07-08 21:00 UTC"
+    "targetToken": "0x638ef78599c404a90545c6cfb460efcff8a019f7",
+    "endTimestamp": 1786647600,
+    "endTimestamp_human": "2026-08-13 19:00 UTC",
+    "url": "https://www.curve.finance/lend/optimism/markets/0x745422BF49f3F6e4A8E12E4abD19339E7910F8C9"
   }
 ]

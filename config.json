@@ -1,7 +1,8 @@
 {
-  "epochStart": 1778706000,
+  "epochStart": 1781722800,
+  "epochStart_human": "2026-06-17 21:00 CEST",
   "epochDuration": 604800,
   "epochCount": 8,
   "rewardTokenDecimals": 18,
-  "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F"
+  "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1"
 }

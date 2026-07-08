@@ -1,11 +1,11 @@
 {
   "distributionChainId": 10,
   "computeChainId": 10,
-  "creator": "0x9f499A0B7c14393502207877B17E3748beaCd70F",
-  "startTimestamp": 1781125200,
-  "startTimestamp_human": "2026-06-10 21:00 UTC",
+  "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
+  "startTimestamp": 1784228400,
+  "startTimestamp_human": "2026-07-16 19:00 UTC",
   "rewardToken": "0x4200000000000000000000000000000000000042",
-  "amount": "2102400000000000000000",
+  "amount": "2138500000000000000000",
   "forwardingEnabled": true,
   "forwardingList": [],
   "distributionMethodParameters": {
@@ -13,7 +13,8 @@
     "distributionSettings": {}
   },
   "campaignType": 189,
-  "controller": "0xa8d25cac55f1453900c38746751e83a37481630b",
-  "endTimestamp": 1781730000,
-  "endTimestamp_human": "2026-06-17 21:00 UTC"
+  "controller": "0xb5EC7A3D591877A66BE4f3eafdC4205E98A1BCAA",
+  "endTimestamp": 1784833200,
+  "endTimestamp_human": "2026-07-23 19:00 UTC",
+  "url": "https://www.curve.finance/lend/optimism/markets/0xb5EC7A3D591877A66BE4f3eafdC4205E98A1BCAA"
 }

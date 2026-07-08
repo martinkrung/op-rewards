@@ -1,0 +1,17 @@
+{
+  "distributionChainId": 10,
+  "computeChainId": 10,
+  "distributionMethodParameters": {
+    "distributionMethod": "DUTCH_AUCTION",
+    "distributionSettings": {}
+  },
+  "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
+  "rewardToken": "0x4200000000000000000000000000000000000042",
+  "startTimestamp": 1778706000,
+  "amount": "14000000000000000000",
+  "forwardingEnabled": true,
+  "forwardingList": [],
+  "campaignType": 188,
+  "targetToken": "0xff9a3085ed83da377a94e32dd4745bb57411ea24",
+  "endTimestamp": 1778713200
+}
