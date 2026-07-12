@@ -35,17 +35,28 @@ SLOTS_DEF = [
     ("8",   7, Decimal(1), 7),
 ]
 
+# One-off manual nudge: 4.2's end pushed +1h (16 Jul 2026 19:00 -> 20:00 UTC), cascading
+# epochs 5-8 start times +1h to stay back-to-back. "days" (OP fraction/floor calc) is
+# untouched, so this doesn't change any OP amount.
+SLOT_EXTRA_SECONDS = {"4.2": 3600}
+
 MERKL_MIN_WEEK = Decimal("1176")   # Merkl weekly minimum per campaign (pro-rated by days/7)
+
+
+def days_label(duration_seconds: int) -> str:
+    d, rem = divmod(duration_seconds, DAY)
+    return str(d) if rem == 0 else f"{d}+{rem // 3600}h"
 
 
 def build_schedule(base: int) -> list[dict]:
     slots, t = [], base
     for label, idx, frac, days in SLOTS_DEF:
+        duration = days * DAY + SLOT_EXTRA_SECONDS.get(label, 0)
         slots.append({
             "label": label, "csv_index": idx, "fraction": frac,
-            "days": days, "start": t, "end": t + days * DAY,
+            "days": days, "start": t, "end": t + duration,
         })
-        t += days * DAY
+        t += duration
     return slots
 
 
@@ -276,7 +287,7 @@ def main() -> None:
         slot_total = sum(op[m][side][si] for m in market_order for side in ("supply", "borrow"))
         schedule_out.append({
             "label": slot["label"], "start": slot["start"], "end": slot["end"],
-            "days": slot["days"], "total_op": float(slot_total),
+            "days": (slot["end"] - slot["start"]) / DAY, "total_op": float(slot_total),
         })
     (output_dir / "schedule.json").write_text(json.dumps(schedule_out, indent=2) + "\n")
 
@@ -418,7 +429,7 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
         ep_total = sum(vals)
         cum += ep_total
         simple.append(
-            f"| Epoch {slot['label']} | {slot['days']} "
+            f"| Epoch {slot['label']} | {days_label(slot['end'] - slot['start'])} "
             f"| {fmt_dt(slot['start'], timezone.utc)} | {fmt_dt(slot['start'], CEST)} | "
             + " | ".join(fmt(v) for v in vals)
             + f" | {fmt(ep_total)} | {fmt(cum)} |"
@@ -432,7 +443,8 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
         f"_Generated: {date.today()}_",
         "",
         "Epoch 4 is an **8-day** window split into two **4-day** sub-epochs (4.1, 4.2);",
-        "epochs 5–8 therefore start one day later than a uniform weekly cadence.",
+        "4.2 was extended by 1 hour, so epochs 5–8 start one day and one hour later than",
+        "a uniform weekly cadence.",
         "",
         *markets_table(),
         "",
@@ -451,7 +463,7 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
         for j, v in enumerate(vals):
             col_sums[j] += v
         lines.append(
-            f"| Epoch {slot['label']} | {slot['days']} "
+            f"| Epoch {slot['label']} | {days_label(slot['end'] - slot['start'])} "
             f"| {fmt_dt(slot['start'], timezone.utc)} | {fmt_dt(slot['end'], timezone.utc)} "
             f"| {fmt_dt(slot['start'], CEST)} | "
             + " | ".join(fmt(v) for v in vals)

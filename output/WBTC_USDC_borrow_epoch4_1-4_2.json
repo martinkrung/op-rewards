@@ -35,8 +35,8 @@
     },
     "campaignType": 189,
     "controller": "0x9fC15ac3EF97093832f49B7997A58E29b49C56dE",
-    "endTimestamp": 1784228400,
-    "endTimestamp_human": "2026-07-16 19:00 UTC",
+    "endTimestamp": 1784232000,
+    "endTimestamp_human": "2026-07-16 20:00 UTC",
     "url": "https://www.curve.finance/lend/optimism/markets/0x9fC15ac3EF97093832f49B7997A58E29b49C56dE"
   }
 ]

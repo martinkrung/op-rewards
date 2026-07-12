@@ -7,14 +7,14 @@
   },
   "creator": "0xc82a6B91a31Ef5E1e189A68A119dC6A767C56DD1",
   "rewardToken": "0x4200000000000000000000000000000000000042",
-  "startTimestamp": 1785438000,
-  "startTimestamp_human": "2026-07-30 19:00 UTC",
+  "startTimestamp": 1785441600,
+  "startTimestamp_human": "2026-07-30 20:00 UTC",
   "amount": "7334500000000000000000",
   "forwardingEnabled": true,
   "forwardingList": [],
   "campaignType": 188,
   "targetToken": "0xab504518c7b83ed6c67718877c4ffc2b52b29436",
-  "endTimestamp": 1786042800,
-  "endTimestamp_human": "2026-08-06 19:00 UTC",
+  "endTimestamp": 1786046400,
+  "endTimestamp_human": "2026-08-06 20:00 UTC",
   "url": "https://www.curve.finance/lend/optimism/markets/0xb5EC7A3D591877A66BE4f3eafdC4205E98A1BCAA"
 }
