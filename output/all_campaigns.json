@@ -490,7 +490,7 @@
     "rewardToken": "0x4200000000000000000000000000000000000042",
     "startTimestamp": 1783882800,
     "startTimestamp_human": "2026-07-12 19:00 UTC",
-    "amount": "6336751838574150813921",
+    "amount": "6331151838574150813921",
     "forwardingEnabled": true,
     "forwardingList": [],
     "campaignType": 188,
@@ -506,7 +506,7 @@
     "startTimestamp": 1783882800,
     "startTimestamp_human": "2026-07-12 19:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "1584187959643537703480",
+    "amount": "1582787959643537703480",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -586,7 +586,7 @@
     "startTimestamp": 1783882800,
     "startTimestamp_human": "2026-07-12 19:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "672000000000000000000",
+    "amount": "679000000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {

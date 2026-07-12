@@ -86,7 +86,7 @@
     "startTimestamp": 1783882800,
     "startTimestamp_human": "2026-07-12 19:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "672000000000000000000",
+    "amount": "679000000000000000000",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {

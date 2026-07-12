@@ -211,12 +211,13 @@ def main() -> None:
                 Decimal(row[borrow_col].replace(",", "")) * slot["fraction"])
         print(f"Processing {market} ...")
 
-    # --- Merkl minimum floor (pro-rated by days/7) on wstETH_WETH borrow ---
+    # --- Merkl minimum floor (pro-rated by actual elapsed duration/7) on wstETH_WETH borrow ---
     # Shortfall transferred from WBTC_USDC borrow so each slot's total is unchanged.
     adjustments: list[dict] = []
     if "wstETH_WETH" in op and "WBTC_USDC" in op:
         for si, slot in enumerate(slots):
-            min_op = MERKL_MIN_WEEK * Decimal(slot["days"]) / 7
+            duration_days = Decimal(slot["end"] - slot["start"]) / Decimal(DAY)
+            min_op = MERKL_MIN_WEEK * duration_days / 7
             ww = op["wstETH_WETH"]["borrow"][si]
             if ww < min_op:
                 delta = min_op - ww
@@ -488,9 +489,10 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
             "",
             "## Merkl minimum floor adjustment",
             "",
-            "_Merkl requires **1,176 OP/week** per campaign (pro-rated by duration: 672 OP for a 4-day_",
-            "_sub-epoch). All `wstETH_WETH` borrow slots below the floor were topped up; the shortfall_",
-            "_was deducted from `WBTC_USDC` borrow in the same slot so the grand total is unchanged._",
+            "_Merkl requires **1,176 OP/week** per campaign, pro-rated by actual elapsed duration_",
+            "_(e.g. 679 OP for the 4-day-1-hour 4.2 sub-epoch). All `wstETH_WETH` borrow slots below_",
+            "_the floor were topped up; the shortfall was deducted from `WBTC_USDC` borrow in the same_",
+            "_slot so the grand total is unchanged._",
             "",
             "| Epoch | Floor | wstETH_WETH borrow (CSV) | Adjustment | Final | Deducted from WBTC_USDC borrow |",
             "|---|---:|---:|---:|---:|---:|",
