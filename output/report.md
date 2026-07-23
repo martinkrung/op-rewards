@@ -16,10 +16,10 @@ remaining budget; the surplus stays unallocated.
 
 | Market | Supply OP | Borrow OP | Total OP |
 |---|---:|---:|---:|
-| WBTC_USDC | 82,098.99 | 36,780.20 | 118,879.20 |
-| wstETH_USDC | 60,041.80 | 23,234.08 | 83,275.88 |
-| wstETH_WETH | 34,310.20 | 13,536.21 | 47,846.41 |
-| **Grand total** | **176,450.99** | **73,550.49** | **250,001.48** |
+| WBTC_USDC | 82,098.99 | 36,779.97 | 118,878.96 |
+| wstETH_USDC | 60,041.80 | 23,233.92 | 83,275.72 |
+| wstETH_WETH | 34,310.20 | 13,536.11 | 47,846.31 |
+| **Grand total** | **176,450.99** | **73,550.01** | **250,001.00** |
 
 ## Epochs
 
@@ -36,8 +36,8 @@ remaining budget; the surplus stays unallocated.
 | Epoch 8 | 7 | 06 Aug 2026 20:00 | 13 Aug 2026 20:00 | 06 Aug 2026 22:00 | 3,258.07 | 3,258.07 | 2,167.13 | 2,167.13 | 1,226.40 | 1,226.40 | 13,303.20 | 227,676.60 |
 | Epoch 9 | 7 | 13 Aug 2026 20:00 | 20 Aug 2026 20:00 | 13 Aug 2026 22:00 | 1,355.82 | 2,312.99 | 1,176.00 | 1,671.99 | 1,176.00 | 1,176.00 | 8,868.80 | 236,545.40 |
 | Epoch 10 | 7 | 20 Aug 2026 20:00 | 27 Aug 2026 20:00 | 20 Aug 2026 22:00 | 0.00 | 3,227.48 | 0.00 | 2,162.36 | 0.00 | 1,338.20 | 6,728.04 | 243,273.44 |
-| Epoch 11 | 7 | 27 Aug 2026 20:00 | 03 Sep 2026 20:00 | 27 Aug 2026 22:00 | 0.00 | 3,227.48 | 0.00 | 2,162.36 | 0.00 | 1,338.20 | 6,728.04 | 250,001.48 |
-| **Sum** | | | | | **82,098.99** | **36,780.20** | **60,041.80** | **23,234.08** | **34,310.20** | **13,536.21** | **250,001.48** | **250,001.48** |
+| Epoch 11 | 7 | 27 Aug 2026 20:00 | 03 Sep 2026 20:00 | 27 Aug 2026 22:00 | 0.00 | 3,227.25 | 0.00 | 2,162.21 | 0.00 | 1,338.11 | 6,727.56 | 250,001.00 |
+| **Sum** | | | | | **82,098.99** | **36,779.97** | **60,041.80** | **23,233.92** | **34,310.20** | **13,536.11** | **250,001.00** | **250,001.00** |
 
 ## Notes
 
@@ -82,9 +82,12 @@ _unchanged._
 | Epoch 11 | wstETH_WETH borrow | 1,090.13 | **1,176.00** | |
 | Epoch 11 | _drawn from the rest_ | | | −85.87 |
 
-## Full-grant top-up
+## Wind-down top-up & pool cap
 
-_The 2/3 taper left **1,631.01 OP** of the **250,001.48 OP** grant unspent. To use the full grant, that_
-_remainder was spread proportionally across the **6 borrow campaigns** of epochs 10 &_
-_11 (3 markets × 2 epochs), scaling each by its current share. Cumulative spend now_
-_equals the grant exactly._
+_The 2/3 taper left **1,631.01 OP** of the **250,001.48 OP** CSV grant unspent; that remainder was spread_
+_proportionally across the **6 borrow campaigns** of epochs 10 & 11 (3 markets ×_
+_2 epochs)._
+
+_Epochs 7–11 are then capped at the actual remaining pool of **55,582.40 OP**: the_
+_**0.48 OP** overshoot (CSV rounding) was trimmed off **epoch 11** borrow only._
+_Total allocated: **250,001.00 OP**._

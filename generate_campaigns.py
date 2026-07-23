@@ -59,6 +59,10 @@ SLOT_EXTRA_SECONDS = {"4.2": 3600}
 
 MERKL_MIN_WEEK = Decimal("1176")   # Merkl weekly minimum per campaign (pro-rated by days/7)
 
+# Actual OP remaining for the wind-down epochs 7-11 (the CSV grant rounds 0.48 OP
+# high). After the full-grant top-up, the overshoot is trimmed off epoch 11 only.
+TAPER_POOL = Decimal("55582.40")
+
 
 def days_label(duration_seconds: int) -> str:
     d, rem = divmod(duration_seconds, DAY)
@@ -363,6 +367,19 @@ def main() -> None:
             for m in market_order:
                 op[m]["borrow"][i] *= leftover_scale
 
+    # --- cap epochs 7-11 at the actual remaining pool, trimming epoch 11 only ---
+    taper_sum = sum(op[m][side][i] for i in taper_idx
+                    for m in market_order for side in ("supply", "borrow"))
+    pool_trim = taper_sum - TAPER_POOL
+    ep11_i = next(i for i, s in enumerate(slots) if s["label"] == "11")
+    ep11_base = sum(op[m]["borrow"][ep11_i] for m in market_order)
+    if pool_trim > 0 and ep11_base > pool_trim:
+        scale = (ep11_base - pool_trim) / ep11_base
+        for m in market_order:
+            op[m]["borrow"][ep11_i] *= scale
+    else:
+        pool_trim = Decimal(0)
+
     # --- emit campaign JSON ------------------------------------------------
     total_written = 0
     campaigns: dict[str, dict[str, list[dict]]] = {m: {"supply": [], "borrow": []} for m in market_order}
@@ -434,7 +451,10 @@ def main() -> None:
         "borrow": sum(op[m]["borrow"]),
     } for m in market_order]
 
-    leftover_info = ({"amount": leftover, "budget": budget_total}
+    final_total = sum(op[m][side][i] for m in market_order for side in ("supply", "borrow")
+                      for i in range(len(slots)))
+    leftover_info = ({"amount": leftover, "budget": budget_total,
+                      "pool": TAPER_POOL, "trim": pool_trim, "final": final_total}
                      if leftover_scale is not None else None)
     _write_report(output_dir, report_rows, op, market_order, slots, token_decimals,
                   adjustments=adjustments, rebalance_log=rebalance_log,
@@ -682,13 +702,18 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
     if leftover_info:
         lines += [
             "",
-            "## Full-grant top-up",
+            "## Wind-down top-up & pool cap",
             "",
             f"_The 2/3 taper left **{fmt(leftover_info['amount'])} OP** of the "
-            f"**{fmt(leftover_info['budget'])} OP** grant unspent. To use the full grant, that_",
-            "_remainder was spread proportionally across the **6 borrow campaigns** of epochs 10 &_",
-            "_11 (3 markets × 2 epochs), scaling each by its current share. Cumulative spend now_",
-            "_equals the grant exactly._",
+            f"**{fmt(leftover_info['budget'])} OP** CSV grant unspent; that remainder was spread_",
+            "_proportionally across the **6 borrow campaigns** of epochs 10 & 11 (3 markets ×_",
+            "_2 epochs)._",
+            "",
+            f"_Epochs 7–11 are then capped at the actual remaining pool of "
+            f"**{fmt(leftover_info['pool'])} OP**: the_",
+            f"_**{fmt(leftover_info['trim'])} OP** overshoot (CSV rounding) was trimmed off "
+            "**epoch 11** borrow only._",
+            f"_Total allocated: **{fmt(leftover_info['final'])} OP**._",
         ]
 
     (output_dir / "report.md").write_text("\n".join(lines) + "\n")

@@ -6,7 +6,7 @@
     "startTimestamp": 1787860800,
     "startTimestamp_human": "2026-08-27 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "3227475891930789490985",
+    "amount": "3227245633426362231492",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -26,7 +26,7 @@
     "startTimestamp": 1787860800,
     "startTimestamp_human": "2026-08-27 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "2162360229303199323735",
+    "amount": "2162205959573818176228",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -46,7 +46,7 @@
     "startTimestamp": 1787860800,
     "startTimestamp_human": "2026-08-27 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "1338203878766011185278",
+    "amount": "1338108406999819592278",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
