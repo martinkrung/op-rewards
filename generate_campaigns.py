@@ -411,6 +411,22 @@ def main() -> None:
         })
     (output_dir / "schedule.json").write_text(json.dumps(schedule_out, indent=2) + "\n")
 
+    # --- market_breakdown.json (drives plot_markets.py) -------------------
+    breakdown = {
+        "markets": market_order,
+        "epochs": [
+            {
+                "label": slot["label"], "start": slot["start"], "end": slot["end"],
+                "days": (slot["end"] - slot["start"]) / DAY,
+                "op": {m: {"supply": float(op[m]["supply"][si]),
+                           "borrow": float(op[m]["borrow"][si])}
+                       for m in market_order},
+            }
+            for si, slot in enumerate(slots)
+        ],
+    }
+    (output_dir / "market_breakdown.json").write_text(json.dumps(breakdown, indent=2) + "\n")
+
     # --- report ------------------------------------------------------------
     report_rows = [{
         "market": m,

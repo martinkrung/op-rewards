@@ -1,0 +1,249 @@
+{
+  "markets": [
+    "WBTC_USDC",
+    "wstETH_USDC",
+    "wstETH_WETH"
+  ],
+  "epochs": [
+    {
+      "label": "1",
+      "start": 1781722800,
+      "end": 1782327600,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 7526.4,
+          "borrow": 5635.48
+        },
+        "wstETH_USDC": {
+          "supply": 9478.8,
+          "borrow": 1958.3
+        },
+        "wstETH_WETH": {
+          "supply": 5331.8,
+          "borrow": 1176.0
+        }
+      }
+    },
+    {
+      "label": "2",
+      "start": 1782327600,
+      "end": 1782932400,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 12784.664,
+          "borrow": 3196.166
+        },
+        "wstETH_USDC": {
+          "supply": 9478.8,
+          "borrow": 2154.1
+        },
+        "wstETH_WETH": {
+          "supply": 5331.8,
+          "borrow": 1176.0
+        }
+      }
+    },
+    {
+      "label": "3",
+      "start": 1782932400,
+      "end": 1783537200,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 13701.592,
+          "borrow": 3425.398
+        },
+        "wstETH_USDC": {
+          "supply": 9004.8,
+          "borrow": 2369.5
+        },
+        "wstETH_WETH": {
+          "supply": 5065.2,
+          "borrow": 1176.0
+        }
+      }
+    },
+    {
+      "label": "4.1",
+      "start": 1783537200,
+      "end": 1783882800,
+      "days": 4.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 6541.224161425849,
+          "borrow": 1635.3060403564623
+        },
+        "wstETH_USDC": {
+          "supply": 4339.980314971557,
+          "borrow": 1142.044009893212
+        },
+        "wstETH_WETH": {
+          "supply": 2441.2579519373357,
+          "borrow": 672.0
+        }
+      }
+    },
+    {
+      "label": "4.2",
+      "start": 1783882800,
+      "end": 1784232000,
+      "days": 4.041666666666667,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 6331.151838574151,
+          "borrow": 1582.7879596435378
+        },
+        "wstETH_USDC": {
+          "supply": 4214.619685028443,
+          "borrow": 1109.055990106788
+        },
+        "wstETH_WETH": {
+          "supply": 2370.7420480626643,
+          "borrow": 679.0
+        }
+      }
+    },
+    {
+      "label": "5",
+      "start": 1784232000,
+      "end": 1784836800,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 12354.904,
+          "borrow": 3088.726
+        },
+        "wstETH_USDC": {
+          "supply": 8126.9,
+          "borrow": 2138.5
+        },
+        "wstETH_WETH": {
+          "supply": 4571.4,
+          "borrow": 1176.0
+        }
+      }
+    },
+    {
+      "label": "6",
+      "start": 1784836800,
+      "end": 1785441600,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 11729.04,
+          "borrow": 2932.26
+        },
+        "wstETH_USDC": {
+          "supply": 7720.5,
+          "borrow": 2031.6
+        },
+        "wstETH_WETH": {
+          "supply": 4342.8,
+          "borrow": 1176.0
+        }
+      }
+    },
+    {
+      "label": "7",
+      "start": 1785441600,
+      "end": 1786046400,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 6516.133333333333,
+          "borrow": 3258.0666666666666
+        },
+        "wstETH_USDC": {
+          "supply": 4334.266666666666,
+          "borrow": 2167.133333333333
+        },
+        "wstETH_WETH": {
+          "supply": 2452.8,
+          "borrow": 1226.4
+        }
+      }
+    },
+    {
+      "label": "8",
+      "start": 1786046400,
+      "end": 1786651200,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 3258.0666666666666,
+          "borrow": 3258.0666666666666
+        },
+        "wstETH_USDC": {
+          "supply": 2167.133333333333,
+          "borrow": 2167.133333333333
+        },
+        "wstETH_WETH": {
+          "supply": 1226.4,
+          "borrow": 1226.4
+        }
+      }
+    },
+    {
+      "label": "9",
+      "start": 1786651200,
+      "end": 1787256000,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 1355.8169430729172,
+          "borrow": 2312.9930486078847
+        },
+        "wstETH_USDC": {
+          "supply": 1176.0,
+          "borrow": 1671.9900083191978
+        },
+        "wstETH_WETH": {
+          "supply": 1176.0,
+          "borrow": 1176.0
+        }
+      }
+    },
+    {
+      "label": "10",
+      "start": 1787256000,
+      "end": 1787860800,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 0.0,
+          "borrow": 3227.4758919307897
+        },
+        "wstETH_USDC": {
+          "supply": 0.0,
+          "borrow": 2162.3602293031995
+        },
+        "wstETH_WETH": {
+          "supply": 0.0,
+          "borrow": 1338.2038787660113
+        }
+      }
+    },
+    {
+      "label": "11",
+      "start": 1787860800,
+      "end": 1788465600,
+      "days": 7.0,
+      "op": {
+        "WBTC_USDC": {
+          "supply": 0.0,
+          "borrow": 3227.4758919307897
+        },
+        "wstETH_USDC": {
+          "supply": 0.0,
+          "borrow": 2162.3602293031995
+        },
+        "wstETH_WETH": {
+          "supply": 0.0,
+          "borrow": 1338.2038787660113
+        }
+      }
+    }
+  ]
+}
