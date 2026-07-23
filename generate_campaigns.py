@@ -41,13 +41,15 @@ SLOTS_DEF = [
 # Every epoch-6 per-market total is scaled by (2/3)**power, then split between
 # supply and borrow by that epoch's supply_fraction (applied to all 3 markets).
 # Ratio shift: ep6 80/20 -> ep7 66/33 -> ep8 50/50 -> ep9 33/67 -> ep10 0/100.
-# Each entry: (label, supply_fraction, duration_days).
+# Epoch 11 repeats epoch 10 (same power, so same total), not a further decay step.
+# Each entry: (label, supply_fraction, duration_days, decay_power).
 TAPER_DECAY = Decimal(2) / Decimal(3)
 TAPER_DEF = [
-    ("7",  Decimal(2) / Decimal(3), 7),   # 66 / 33
-    ("8",  Decimal(1) / Decimal(2), 7),   # 50 / 50
-    ("9",  Decimal(1) / Decimal(3), 7),   # 33 / 67
-    ("10", Decimal(0),              7),   #  0 / 100  (borrow only)
+    ("7",  Decimal(2) / Decimal(3), 7, 1),   # 66 / 33
+    ("8",  Decimal(1) / Decimal(2), 7, 2),   # 50 / 50
+    ("9",  Decimal(1) / Decimal(3), 7, 3),   # 33 / 67
+    ("10", Decimal(0),              7, 4),   #  0 / 100  (borrow only)
+    ("11", Decimal(0),              7, 4),   #  0 / 100  (same total as ep10)
 ]
 
 # One-off manual nudge: 4.2's end pushed +1h (16 Jul 2026 19:00 -> 20:00 UTC), cascading
@@ -72,7 +74,7 @@ def build_schedule(base: int) -> list[dict]:
             "days": days, "start": t, "end": t + duration,
         })
         t += duration
-    for power, (label, supply_frac, days) in enumerate(TAPER_DEF, start=1):
+    for label, supply_frac, days, power in TAPER_DEF:
         duration = days * DAY + SLOT_EXTRA_SECONDS.get(label, 0)
         slots.append({
             "label": label, "mode": "taper", "taper_power": power,
@@ -447,7 +449,7 @@ def _write_groups(output_dir: Path, prefix: str, per_slot, slots, flat=None) -> 
         "epoch1-3":     ["1", "2", "3"],
         "epoch4_1-4_2": ["4.1", "4.2"],
         "epoch5-6":     ["5", "6"],
-        "epoch7-10":    ["7", "8", "9", "10"],
+        "epoch7-11":    ["7", "8", "9", "10", "11"],
     }
     for gsuffix, glabels in groups.items():
         (output_dir / f"{prefix}_{gsuffix}.json").write_text(
@@ -550,13 +552,14 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
         f"_Generated: {date.today()}_",
         "",
         "Epoch 4 is an **8-day** window split into two **4-day** sub-epochs (4.1, 4.2);",
-        "4.2 was extended by 1 hour, so epochs 5–10 start one day and one hour later than",
+        "4.2 was extended by 1 hour, so epochs 5–11 start one day and one hour later than",
         "a uniform weekly cadence.",
         "",
         "Epochs **7–10** are a wind-down: each epoch's grand total is **2/3** of the previous",
         "epoch (anchored to epoch 6), and the supply/borrow split shifts across all markets",
-        "80/20 (ep6) → 66/33 → 50/50 → 33/67 → **0/100** (ep10, borrow only). The 2/3 chain",
-        "deliberately does not spend the whole remaining budget; the surplus stays unallocated.",
+        "80/20 (ep6) → 66/33 → 50/50 → 33/67 → **0/100** (ep10, borrow only). **Epoch 11**",
+        "repeats epoch 10 (same total, 0/100). The taper deliberately does not spend the whole",
+        "remaining budget; the surplus stays unallocated.",
         "",
         *markets_table(),
         "",

@@ -3,22 +3,23 @@
 _Generated: 2026-07-23_
 
 Epoch 4 is an **8-day** window split into two **4-day** sub-epochs (4.1, 4.2);
-4.2 was extended by 1 hour, so epochs 5–10 start one day and one hour later than
+4.2 was extended by 1 hour, so epochs 5–11 start one day and one hour later than
 a uniform weekly cadence.
 
 Epochs **7–10** are a wind-down: each epoch's grand total is **2/3** of the previous
 epoch (anchored to epoch 6), and the supply/borrow split shifts across all markets
-80/20 (ep6) → 66/33 → 50/50 → 33/67 → **0/100** (ep10, borrow only). The 2/3 chain
-deliberately does not spend the whole remaining budget; the surplus stays unallocated.
+80/20 (ep6) → 66/33 → 50/50 → 33/67 → **0/100** (ep10, borrow only). **Epoch 11**
+repeats epoch 10 (same total, 0/100). The taper deliberately does not spend the whole
+remaining budget; the surplus stays unallocated.
 
 ## Markets
 
 | Market | Supply OP | Borrow OP | Total OP |
 |---|---:|---:|---:|
-| WBTC_USDC | 82,098.99 | 33,161.52 | 115,260.52 |
-| wstETH_USDC | 60,041.80 | 20,809.62 | 80,851.42 |
-| wstETH_WETH | 34,310.20 | 12,035.80 | 46,346.00 |
-| **Grand total** | **176,450.99** | **66,006.94** | **242,457.93** |
+| WBTC_USDC | 82,098.99 | 35,997.80 | 118,096.79 |
+| wstETH_USDC | 60,041.80 | 22,709.88 | 82,751.68 |
+| wstETH_WETH | 34,310.20 | 13,211.80 | 47,522.00 |
+| **Grand total** | **176,450.99** | **71,919.47** | **248,370.47** |
 
 ## Epochs
 
@@ -35,11 +36,12 @@ deliberately does not spend the whole remaining budget; the surplus stays unallo
 | Epoch 8 | 7 | 06 Aug 2026 20:00 | 13 Aug 2026 20:00 | 06 Aug 2026 22:00 | 3,258.07 | 3,258.07 | 2,167.13 | 2,167.13 | 1,226.40 | 1,226.40 | 13,303.20 | 227,676.60 |
 | Epoch 9 | 7 | 13 Aug 2026 20:00 | 20 Aug 2026 20:00 | 13 Aug 2026 22:00 | 1,355.82 | 2,312.99 | 1,176.00 | 1,671.99 | 1,176.00 | 1,176.00 | 8,868.80 | 236,545.40 |
 | Epoch 10 | 7 | 20 Aug 2026 20:00 | 27 Aug 2026 20:00 | 20 Aug 2026 22:00 | 0.00 | 2,836.27 | 0.00 | 1,900.26 | 0.00 | 1,176.00 | 5,912.53 | 242,457.93 |
-| **Sum** | | | | | **82,098.99** | **33,161.52** | **60,041.80** | **20,809.62** | **34,310.20** | **12,035.80** | **242,457.93** | **242,457.93** |
+| Epoch 11 | 7 | 27 Aug 2026 20:00 | 03 Sep 2026 20:00 | 27 Aug 2026 22:00 | 0.00 | 2,836.27 | 0.00 | 1,900.26 | 0.00 | 1,176.00 | 5,912.53 | 248,370.47 |
+| **Sum** | | | | | **82,098.99** | **35,997.80** | **60,041.80** | **22,709.88** | **34,310.20** | **13,211.80** | **248,370.47** | **248,370.47** |
 
 ## Notes
 
-- 3 markets × 2 sides × 11 slots (epoch 4 split into 4.1 + 4.2)
+- 3 markets × 2 sides × 12 slots (epoch 4 split into 4.1 + 4.2)
 - Reward token decimals: 18
 - Amounts are exact (computed with `decimal.Decimal`, no float rounding)
 
@@ -77,3 +79,5 @@ _unchanged._
 | Epoch 9 | _drawn from the rest_ | | | −929.63 |
 | Epoch 10 | wstETH_WETH borrow | 1,090.13 | **1,176.00** | |
 | Epoch 10 | _drawn from the rest_ | | | −85.87 |
+| Epoch 11 | wstETH_WETH borrow | 1,090.13 | **1,176.00** | |
+| Epoch 11 | _drawn from the rest_ | | | −85.87 |
