@@ -15,10 +15,10 @@ deliberately does not spend the whole remaining budget; the surplus stays unallo
 
 | Market | Supply OP | Borrow OP | Total OP |
 |---|---:|---:|---:|
-| WBTC_USDC | 82,191.21 | 33,632.64 | 115,823.85 |
-| wstETH_USDC | 59,828.97 | 21,090.05 | 80,919.02 |
-| wstETH_WETH | 33,679.27 | 12,035.80 | 45,715.07 |
-| **Grand total** | **175,699.44** | **66,758.49** | **242,457.93** |
+| WBTC_USDC | 82,098.99 | 33,161.52 | 115,260.52 |
+| wstETH_USDC | 60,041.80 | 20,809.62 | 80,851.42 |
+| wstETH_WETH | 34,310.20 | 12,035.80 | 46,346.00 |
+| **Grand total** | **176,450.99** | **66,006.94** | **242,457.93** |
 
 ## Epochs
 
@@ -33,9 +33,9 @@ deliberately does not spend the whole remaining budget; the surplus stays unallo
 | Epoch 6 | 7 | 23 Jul 2026 20:00 | 30 Jul 2026 20:00 | 23 Jul 2026 22:00 | 11,729.04 | 2,932.26 | 7,720.50 | 2,031.60 | 4,342.80 | 1,176.00 | 29,932.20 | 194,418.60 |
 | Epoch 7 | 7 | 30 Jul 2026 20:00 | 06 Aug 2026 20:00 | 30 Jul 2026 22:00 | 6,516.13 | 3,258.07 | 4,334.27 | 2,167.13 | 2,452.80 | 1,226.40 | 19,954.80 | 214,373.40 |
 | Epoch 8 | 7 | 06 Aug 2026 20:00 | 13 Aug 2026 20:00 | 06 Aug 2026 22:00 | 3,258.07 | 3,258.07 | 2,167.13 | 2,167.13 | 1,226.40 | 1,226.40 | 13,303.20 | 227,676.60 |
-| Epoch 9 | 7 | 13 Aug 2026 20:00 | 20 Aug 2026 20:00 | 13 Aug 2026 22:00 | 1,448.03 | 2,810.19 | 963.17 | 1,926.34 | 545.07 | 1,176.00 | 8,868.80 | 236,545.40 |
-| Epoch 10 | 7 | 20 Aug 2026 20:00 | 27 Aug 2026 20:00 | 20 Aug 2026 22:00 | 0.00 | 2,810.19 | 0.00 | 1,926.34 | 0.00 | 1,176.00 | 5,912.53 | 242,457.93 |
-| **Sum** | | | | | **82,191.21** | **33,632.64** | **59,828.97** | **21,090.05** | **33,679.27** | **12,035.80** | **242,457.93** | **242,457.93** |
+| Epoch 9 | 7 | 13 Aug 2026 20:00 | 20 Aug 2026 20:00 | 13 Aug 2026 22:00 | 1,355.82 | 2,312.99 | 1,176.00 | 1,671.99 | 1,176.00 | 1,176.00 | 8,868.80 | 236,545.40 |
+| Epoch 10 | 7 | 20 Aug 2026 20:00 | 27 Aug 2026 20:00 | 20 Aug 2026 22:00 | 0.00 | 2,836.27 | 0.00 | 1,900.26 | 0.00 | 1,176.00 | 5,912.53 | 242,457.93 |
+| **Sum** | | | | | **82,098.99** | **33,161.52** | **60,041.80** | **20,809.62** | **34,310.20** | **12,035.80** | **242,457.93** | **242,457.93** |
 
 ## Notes
 
@@ -59,6 +59,21 @@ _slot so the grand total is unchanged._
 | Epoch 4.2 | 679.00 | 277.26 | +401.74 | **679.00** | −401.74 |
 | Epoch 5 | 1,176.00 | 534.63 | +641.37 | **1,176.00** | −641.37 |
 | Epoch 6 | 1,176.00 | 507.90 | +668.10 | **1,176.00** | −668.10 |
-| Epoch 9 | 1,176.00 | 1,090.13 | +85.87 | **1,176.00** | −85.87 |
-| Epoch 10 | 1,176.00 | 1,090.13 | +85.87 | **1,176.00** | −85.87 |
-| **Total** | | | **+4,176.93** | | **−4,176.93** |
+| **Total** | | | **+4,005.20** | | **−4,005.20** |
+
+## Merkl floor — wind-down epochs (7–10)
+
+_Every campaign must be ≥ **1,176 OP/week**. After the 2/3 taper some campaigns_
+_fell below the floor; each was lifted to 1,176 OP and the shortfall drawn_
+_proportionally from the headroom (amount above the floor) of the other campaigns_
+_in the same epoch, so no campaign drops below the floor and the epoch total is_
+_unchanged._
+
+| Epoch | Campaign lifted | Was | To (floor) | Redistributed |
+|---|---|---:|---:|---:|
+| Epoch 9 | wstETH_USDC supply | 963.17 | **1,176.00** | |
+| Epoch 9 | wstETH_WETH supply | 545.07 | **1,176.00** | |
+| Epoch 9 | wstETH_WETH borrow | 1,090.13 | **1,176.00** | |
+| Epoch 9 | _drawn from the rest_ | | | −929.63 |
+| Epoch 10 | wstETH_WETH borrow | 1,090.13 | **1,176.00** | |
+| Epoch 10 | _drawn from the rest_ | | | −85.87 |

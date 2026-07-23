@@ -6,7 +6,7 @@
     "startTimestamp": 1787256000,
     "startTimestamp_human": "2026-08-20 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "2810192592592592592592",
+    "amount": "2836273088978443037164",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -26,7 +26,7 @@
     "startTimestamp": 1787256000,
     "startTimestamp_human": "2026-08-20 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "1926340740740740740740",
+    "amount": "1900260244354890296168",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {

@@ -104,6 +104,42 @@ def apply_merkl_floor(op, slots, indices, adjustments) -> None:
             })
 
 
+def apply_taper_floor(op, slots, indices, market_order, log) -> None:
+    """Lift every below-minimum campaign in the given slots up to the pro-rated
+    Merkl minimum (1,176 OP/week), funding the top-ups from the *excess* (amount
+    above the floor) of the other campaigns in the same slot, proportionally — so
+    no campaign is pushed below the floor and each slot's total is unchanged.
+    Zero-amount campaigns (e.g. epoch 10 supply at 0/100) are ignored: they emit
+    no campaign, so there is nothing to floor."""
+    for si in indices:
+        slot = slots[si]
+        duration_days = Decimal(slot["end"] - slot["start"]) / Decimal(DAY)
+        min_op = MERKL_MIN_WEEK * duration_days / 7
+        deficit = Decimal(0)
+        topped = []
+        for m in market_order:
+            for side in ("supply", "borrow"):
+                v = op[m][side][si]
+                if 0 < v < min_op:
+                    deficit += min_op - v
+                    topped.append({"market": m, "side": side, "original_op": v})
+                    op[m][side][si] = min_op
+        if deficit == 0:
+            continue
+        donors = [(m, side, op[m][side][si] - min_op)
+                  for m in market_order for side in ("supply", "borrow")
+                  if op[m][side][si] > min_op]
+        excess = sum(e for _, _, e in donors)
+        if excess < deficit:
+            raise ValueError(
+                f"epoch {slot['label']}: headroom above Merkl floor ({excess:.2f} OP) "
+                f"cannot fund the top-ups ({deficit:.2f} OP)")
+        for m, side, e in donors:
+            op[m][side][si] -= deficit * (e / excess)
+        log.append({"label": slot["label"], "floor": min_op,
+                    "deficit": deficit, "topped": topped})
+
+
 def load_json(path: Path) -> dict:
     with open(path) as f:
         return json.load(f)
@@ -299,9 +335,13 @@ def main() -> None:
             op[market]["supply"][si] = market_total * s_frac
             op[market]["borrow"][si] = market_total * (Decimal(1) - s_frac)
 
-    # taper epochs also honor the Merkl floor (ep9/ep10 borrow dips just below it)
+    # taper epochs honor the Merkl floor on ALL campaigns, not just wstETH_WETH borrow:
+    # after the 2/3 taper some supply/borrow campaigns dip below 1,176 OP/week (e.g.
+    # ep9 wstETH_USDC & wstETH_WETH supply, ep10 wstETH_WETH borrow). Lift them to the
+    # floor and draw the shortfall proportionally from the rest of the epoch.
     taper_idx = [i for i, s in enumerate(slots) if s["mode"] == "taper"]
-    apply_merkl_floor(op, slots, taper_idx, adjustments)
+    taper_floor_log: list[dict] = []
+    apply_taper_floor(op, slots, taper_idx, market_order, taper_floor_log)
 
     # --- emit campaign JSON ------------------------------------------------
     total_written = 0
@@ -359,7 +399,8 @@ def main() -> None:
     } for m in market_order]
 
     _write_report(output_dir, report_rows, op, market_order, slots, token_decimals,
-                  adjustments=adjustments, rebalance_log=rebalance_log)
+                  adjustments=adjustments, rebalance_log=rebalance_log,
+                  taper_floor_log=taper_floor_log)
 
     # --- console summary ---------------------------------------------------
     print("\nCumulative OP spend after each slot:")
@@ -442,7 +483,7 @@ def _run_test(config: dict, token_decimals: int) -> None:
 
 # ----------------------------------------------------------------------------
 def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
-                  adjustments=None, rebalance_log=None) -> None:
+                  adjustments=None, rebalance_log=None, taper_floor_log=None) -> None:
     from datetime import date, timezone, timedelta
     CEST = timezone(timedelta(hours=2))
 
@@ -573,6 +614,30 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
                 f"| +{fmt(a['delta_op'])} | **{fmt(a['floor'])}** | −{fmt(a['delta_op'])} |"
             )
         lines.append(f"| **Total** | | | **+{fmt(total_adj)}** | | **−{fmt(total_adj)}** |")
+
+    if taper_floor_log:
+        lines += [
+            "",
+            "## Merkl floor — wind-down epochs (7–10)",
+            "",
+            "_Every campaign must be ≥ **1,176 OP/week**. After the 2/3 taper some campaigns_",
+            "_fell below the floor; each was lifted to 1,176 OP and the shortfall drawn_",
+            "_proportionally from the headroom (amount above the floor) of the other campaigns_",
+            "_in the same epoch, so no campaign drops below the floor and the epoch total is_",
+            "_unchanged._",
+            "",
+            "| Epoch | Campaign lifted | Was | To (floor) | Redistributed |",
+            "|---|---|---:|---:|---:|",
+        ]
+        for entry in taper_floor_log:
+            for t in entry["topped"]:
+                lines.append(
+                    f"| Epoch {entry['label']} | {t['market']} {t['side']} "
+                    f"| {fmt(t['original_op'])} | **{fmt(entry['floor'])}** | |"
+                )
+            lines.append(
+                f"| Epoch {entry['label']} | _drawn from the rest_ | | | −{fmt(entry['deficit'])} |"
+            )
 
     (output_dir / "report.md").write_text("\n".join(lines) + "\n")
 
