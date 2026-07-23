@@ -1206,7 +1206,7 @@
     "startTimestamp": 1787256000,
     "startTimestamp_human": "2026-08-20 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "2836273088978443037164",
+    "amount": "3227475891930789490985",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -1226,7 +1226,7 @@
     "startTimestamp": 1787256000,
     "startTimestamp_human": "2026-08-20 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "1900260244354890296168",
+    "amount": "2162360229303199323735",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -1246,7 +1246,7 @@
     "startTimestamp": 1787256000,
     "startTimestamp_human": "2026-08-20 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "1176000000000000000000",
+    "amount": "1338203878766011185278",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -1266,7 +1266,7 @@
     "startTimestamp": 1787860800,
     "startTimestamp_human": "2026-08-27 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "2836273088978443037164",
+    "amount": "3227475891930789490985",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -1286,7 +1286,7 @@
     "startTimestamp": 1787860800,
     "startTimestamp_human": "2026-08-27 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "1900260244354890296168",
+    "amount": "2162360229303199323735",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {
@@ -1306,7 +1306,7 @@
     "startTimestamp": 1787860800,
     "startTimestamp_human": "2026-08-27 20:00 UTC",
     "rewardToken": "0x4200000000000000000000000000000000000042",
-    "amount": "1176000000000000000000",
+    "amount": "1338203878766011185278",
     "forwardingEnabled": true,
     "forwardingList": [],
     "distributionMethodParameters": {

@@ -259,6 +259,7 @@ def main() -> None:
     templates: dict[str, dict] = {}
     market_urls: dict[str, str | None] = {}
     op: dict[str, dict[str, list[Decimal]]] = {}   # op[market][side] = [per-slot Decimal OP]
+    budget_total = Decimal(0)   # full grant = every CSV epoch row, both sides, all markets
 
     for csv_path, market in markets:
         supply_tpl_path = ROOT / "templates" / f"supply_template_{market}.json"
@@ -279,6 +280,9 @@ def main() -> None:
         )
 
         supply_col, borrow_col, epoch_rows = parse_csv(csv_path)
+        for row in epoch_rows:
+            budget_total += (Decimal(row[supply_col].replace(",", ""))
+                             + Decimal(row[borrow_col].replace(",", "")))
         needed = max(s["csv_index"] for s in slots if s["mode"] == "csv") + 1
         if len(epoch_rows) < needed:
             print(f"  WARNING: {market}: need {needed} epoch rows, found {len(epoch_rows)}",
@@ -345,6 +349,20 @@ def main() -> None:
     taper_floor_log: list[dict] = []
     apply_taper_floor(op, slots, taper_idx, market_order, taper_floor_log)
 
+    # --- spend the remaining grant: scale the 6 borrow campaigns of epochs 10 & 11 ---
+    # (3 markets × 2 epochs) up proportionally so cumulative spend == the full grant.
+    spend_idx = [i for i, s in enumerate(slots) if s["label"] in ("10", "11")]
+    spent = sum(op[m][side][i] for m in market_order for side in ("supply", "borrow")
+                for i in range(len(slots)))
+    leftover = budget_total - spent
+    spend_base = sum(op[m]["borrow"][i] for i in spend_idx for m in market_order)
+    leftover_scale = None
+    if leftover > 0 and spend_base > 0:
+        leftover_scale = (spend_base + leftover) / spend_base
+        for i in spend_idx:
+            for m in market_order:
+                op[m]["borrow"][i] *= leftover_scale
+
     # --- emit campaign JSON ------------------------------------------------
     total_written = 0
     campaigns: dict[str, dict[str, list[dict]]] = {m: {"supply": [], "borrow": []} for m in market_order}
@@ -400,9 +418,11 @@ def main() -> None:
         "borrow": sum(op[m]["borrow"]),
     } for m in market_order]
 
+    leftover_info = ({"amount": leftover, "budget": budget_total}
+                     if leftover_scale is not None else None)
     _write_report(output_dir, report_rows, op, market_order, slots, token_decimals,
                   adjustments=adjustments, rebalance_log=rebalance_log,
-                  taper_floor_log=taper_floor_log)
+                  taper_floor_log=taper_floor_log, leftover_info=leftover_info)
 
     # --- console summary ---------------------------------------------------
     print("\nCumulative OP spend after each slot:")
@@ -485,7 +505,8 @@ def _run_test(config: dict, token_decimals: int) -> None:
 
 # ----------------------------------------------------------------------------
 def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
-                  adjustments=None, rebalance_log=None, taper_floor_log=None) -> None:
+                  adjustments=None, rebalance_log=None, taper_floor_log=None,
+                  leftover_info=None) -> None:
     from datetime import date, timezone, timedelta
     CEST = timezone(timedelta(hours=2))
 
@@ -641,6 +662,18 @@ def _write_report(output_dir, rows, op, market_order, slots, token_decimals,
             lines.append(
                 f"| Epoch {entry['label']} | _drawn from the rest_ | | | −{fmt(entry['deficit'])} |"
             )
+
+    if leftover_info:
+        lines += [
+            "",
+            "## Full-grant top-up",
+            "",
+            f"_The 2/3 taper left **{fmt(leftover_info['amount'])} OP** of the "
+            f"**{fmt(leftover_info['budget'])} OP** grant unspent. To use the full grant, that_",
+            "_remainder was spread proportionally across the **6 borrow campaigns** of epochs 10 &_",
+            "_11 (3 markets × 2 epochs), scaling each by its current share. Cumulative spend now_",
+            "_equals the grant exactly._",
+        ]
 
     (output_dir / "report.md").write_text("\n".join(lines) + "\n")
 
